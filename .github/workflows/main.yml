@@ -1,0 +1,23 @@
+
+name: My First GitHub Actions
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  first-job: 
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: welcome msd
+          run: echo"hell0 onkar chavan" 
+
+        - name: check current directory 
+          run: pwd
+
+        - name: check files
+          run: ls
+
+        -name: check java version 
+        run: java --version 
